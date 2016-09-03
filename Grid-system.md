@@ -1,4 +1,3 @@
-#Grid system
 Grid system is mobile first. Thanks to *SASS* you can modify the variables *$widthMax, $widthMin, $widthIncreasedBy* in *helpers => variables* and create how many columns grid you want.
  
 | Screen      | Prefix |   Size   |   Device  |
