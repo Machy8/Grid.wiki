@@ -1,3 +1,5 @@
+*note: Wiki is actual for sass-migration branch*
+
 Grid is an intuitive, easy to use, mobile first CSS framework based on Flexbox. It contains a various useful set of components and some external stuff such as [Normalize](https://github.com/necolas/normalize.css) and [micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack).
 
 ##Installation
