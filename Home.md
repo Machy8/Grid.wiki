@@ -1,16 +1,29 @@
-- Grid contains various components you can use on your website.
-- The components are
-* [Grid system](#grid-system)
-* [Alignment](#alignment)
-* [Ordering](#ordering)
-* [Display types](#display-types)
-* [Visibility](#visibility)
-* [Positioning](#positioning)
-* [Text formatting](#text-formatting)
-* [List formatting](#list-formatting)
-* [Element radius](#element-radius)
-* [Overflow](#overflow)
-* [Resize](#resize)
-* [Cursor](#cursor)
-* [Resets](#resets)
-* [Clearfix](#clearfix)
+Grid is an intuitive, easy to use, mobile first CSS framework based on Flexbox. It contains a various useful set of components and some external stuff such as [Normalize](https://github.com/necolas/normalize.css) and [micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack).
+
+- [Grid system](https://github.com/Machy8/Grid/wiki/Grid-system)
+
+**Alignment**
+- [Alignment](https://github.com/Machy8/Grid/wiki/Alignment)
+- [Positioning](https://github.com/Machy8/Grid/wiki/Positioning)
+- [Ordering](https://github.com/Machy8/Grid/wiki/Ordering)
+
+**Formatting**
+- [Text formatting](https://github.com/Machy8/Grid/wiki/Text-formatting)
+- [List formatting](https://github.com/Machy8/Grid/wiki/List-formatting)
+- [Element radius](https://github.com/Machy8/Grid/wiki/Element-radius)
+- [Display types](https://github.com/Machy8/Grid/wiki/Display-types)
+- [Visibility](https://github.com/Machy8/Grid/wiki/Visibility)
+
+**Resize and overflow**
+- [Resize](https://github.com/Machy8/Grid/wiki/Resize)
+- [Overflow](https://github.com/Machy8/Grid/wiki/Overflow)
+
+**Resets**
+- [Resets](https://github.com/Machy8/Grid/wiki/Resets)
+- [Clearfix](https://github.com/Machy8/Grid/wiki/Clearfix)
+
+**Uncategorized**
+- [Cursor](https://github.com/Machy8/Grid/wiki/Cursor)
+
+
+
