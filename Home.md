@@ -1,0 +1,16 @@
+- Grid contains various components you can use on your website.
+- The components are
+* [Grid system](#grid-system)
+* [Alignment](#alignment)
+* [Ordering](#ordering)
+* [Display types](#display-types)
+* [Visibility](#visibility)
+* [Positioning](#positioning)
+* [Text formatting](#text-formatting)
+* [List formatting](#list-formatting)
+* [Element radius](#element-radius)
+* [Overflow](#overflow)
+* [Resize](#resize)
+* [Cursor](#cursor)
+* [Resets](#resets)
+* [Clearfix](#clearfix)
