@@ -8,7 +8,7 @@ Grid system is mobile first. Thanks to *SASS* you can modify the variables *$wid
 | Extra large |   xl   | > 1441px | > Desktop |
 
 ## Columns
-**There are fluid grids with fixed size where each size means max-width in percentages**
+**There are columns with fixed size where each size means max-width in percentages**
  - 20 column fluid grid (affects self)
  - sizes are from 5 to 100 increased by 5: 5, 10, 15..., 90, 95, 100
 
