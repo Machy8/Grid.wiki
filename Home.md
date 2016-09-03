@@ -1,5 +1,18 @@
 Grid is an intuitive, easy to use, mobile first CSS framework based on Flexbox. It contains a various useful set of components and some external stuff such as [Normalize](https://github.com/necolas/normalize.css) and [micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack).
 
+##Installation
+**Npm**
+```
+npm i grid-css-framework
+```
+
+**Bower**
+```
+bower install grid-css-framework
+```
+
+##Navigation
+
 - [Grid system](https://github.com/Machy8/Grid/wiki/Grid-system)
 
 **Alignment**
@@ -13,8 +26,6 @@ Grid is an intuitive, easy to use, mobile first CSS framework based on Flexbox. 
 - [Element radius](https://github.com/Machy8/Grid/wiki/Element-radius)
 - [Display types](https://github.com/Machy8/Grid/wiki/Display-types)
 - [Visibility](https://github.com/Machy8/Grid/wiki/Visibility)
-
-**Resize and overflow**
 - [Resize](https://github.com/Machy8/Grid/wiki/Resize)
 - [Overflow](https://github.com/Machy8/Grid/wiki/Overflow)
 
@@ -24,6 +35,5 @@ Grid is an intuitive, easy to use, mobile first CSS framework based on Flexbox. 
 
 **Uncategorized**
 - [Cursor](https://github.com/Machy8/Grid/wiki/Cursor)
-
 
 
