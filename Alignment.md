@@ -72,6 +72,9 @@ There are all possible features including flexbox. Some classes are available wi
 - **Bottom:** valign-bottom
 - **Middle:** valign-middle
 - **Baseline:** valign-baseline
+- **Centered:** vertically-centered
+- **Centered with absolute position:** vertically-centered-absolute
+
 
 ##Examples
 
