@@ -6,6 +6,8 @@ Shortcuts for the list formatting
  - **Disc:** list-disc
  - **Square:** list-square
  - **Decimal:** list-decimal
+ - **Dash:** list-dash
+
 - **Position**
  - **Inside:** list-inside
  - **Outside:** list-outside
