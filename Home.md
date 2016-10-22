@@ -13,6 +13,11 @@ npm i grid-css-framework
 bower install grid-css-framework
 ```
 
+##Browser compatibility
+| IE | Edge | Firefox | Chrome | Chrome for android | Safari | IOS Safari | Opera | Opera mini | Android browser |
+|:--:|:----:|:-------:|:------:|:------------------:|:------:|:----------:|:-----:|:----------:|:---------------:|
+|  9 |  13  |    47   |   49   |         53         |   9.1  |     9.3    |   40  |     All    |       4.4       |
+
 ##Navigation
 
 - [Grid system](https://github.com/Machy8/Grid/wiki/Grid-system)
@@ -37,5 +42,4 @@ bower install grid-css-framework
 
 **Uncategorized**
 - [Cursor](https://github.com/Machy8/Grid/wiki/Cursor)
-
 
