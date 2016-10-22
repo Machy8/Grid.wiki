@@ -2,7 +2,7 @@ Shortcuts for the list formatting
 
 - **Style**
  - **No style:** list-none-style
- - **No style, no frames (margin + padding):** list-none-clear
+ - **No style, no frames (margin & padding):** list-none-clear
  - **Disc:** list-disc
  - **Square:** list-square
  - **Decimal:** list-decimal
