@@ -1,4 +1,4 @@
-*note: Wiki is actual for sass-migration branch*
+*note: Wiki is actual for the sass-migration branch*
 
 - Intuitive, easy to use, mobile first CSS framework based on Flexbox.
 - Contains [Normalize](https://github.com/necolas/normalize.css/blob/master/normalize.css) and [micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack)
