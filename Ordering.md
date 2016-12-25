@@ -5,7 +5,7 @@ In default settings it is available from 1-5 and is available only with prefixes
 
 ##Examples 
 ````Html
-<div class="s-2 m-5">
+<div class="s-order-2 m-order-5">
 Some content
 </div>
 ````
